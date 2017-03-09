@@ -1,15 +1,23 @@
-The configuration currently has limited options:
+## Configuration:
+On first run, a config file will be be generated using the template file. Simply close the bot and edit the config.json
 
+Once completed, you may run the bot again with the changes taking effect.
 
-    {
-    "bot_prefix": "__PREFIX_TO_GIVE_THE_BOTS__"
-    }
+A description of the config is found below:
 
-Explanation for every configuration option:
-
-**bot_prefix**: Give every bot that is managed with the tool a prefix before their displayname.
-
-
-**OPTIONAL Settings:** The settings below are optional, and may not exist in the template config.
-
-**api_port** :  A port number for the api endpoints you may want to host. (To allow your website to interact with the bots)
+| Setting Name                  |  Description                                                                                         |  Default   |
+| :----------------------------:|:-----------------------------------------------------------------------------------------------------|:----------:|
+| `bot_prefix`                  | *Set the display name prefix of all bots*                                                            | `null`     |
+| `api_port`                    | *Set the port at which the API will operate*                                                         | `null`     |
+| `debug`                       | *Enable debugging mode (will show information messages)*                                             | `false`    |
+| `appid`                       | *AppID which you would like all SteamAPI calls to use*                                               | `730`      |
+| `api_key`                     | *API key for main account - Used to get friends list*                                                | `""`       |
+| `tradeCancelTime`             | *Cancel a trade after this much seconds*                                                                                    | `3600`     |
+| `tradePendingCancelTime`      | *Cancel a trade after this much seconds if it still requires confirmation*                           | `3600`     |
+| `language`                    | *Set language of the item descriptions [Check below for list]*                                       | `en`       |
+| `tradePollInterval`           | *Check for new trades every X milliseconds*                                                          | `5000`     |
+| `tradeCancelOfferCount`       | *Cancel trades if there is X amount of trades outgoing/incoming per bot*                             | `30`       |
+| `tradeCancelOfferCountMinAge` | *Automatic cancel trade if it is minimum X seconds old.*                                             | `60`       |
+| `cancelTradeOnOverflow`       | *Automatically cancel old trades if there is 5 trades per person or 30 trades overall (Steam limit)* | `true`     |
+---
+Check here for language codes
