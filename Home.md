@@ -6,7 +6,7 @@ The goal of this project is to combine various API's into a single easily access
 
  
 
-### To set-up the bot for the first time, please go [here](https://github.com/Undeadkillz/node-steam-bot-manager/wiki/Setup-&-Registeration).
+### To set-up the bot for the first time, please go [here](https://github.com/Undeadkillz/node-steam-bot-manager/wiki/Setup-&-Registration).
 
 ### For configuration, please go [here](https://github.com/Undeadkillz/node-steam-bot-manager/wiki/Configuration).
 
