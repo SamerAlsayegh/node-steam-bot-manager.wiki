@@ -11,4 +11,4 @@ The goal of this project is to combine various API's into a single easily access
 ### For configuration, please go [here](https://github.com/Undeadkillz/node-steam-bot-manager/wiki/Configuration).
 
 
-### To update the framework, simply type '*npm update*'
+### To update the Manager, simply type '*npm update*'. This will fetch the latest updates.
