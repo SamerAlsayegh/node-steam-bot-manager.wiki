@@ -12,12 +12,12 @@ A description of the config is found below:
 | `debug`                       | *Enable debugging mode (will show information messages)*                                             | `false`    |
 | `appid`                       | *AppID which you would like all SteamAPI calls to use*                                               | `730`      |
 | `api_key`                     | *API key for main account - Used to get friends list*                                                | `""`       |
-| `tradeCancelTime`             | *Cancel a trade after this much seconds*                                                                                    | `3600`     |
-| `tradePendingCancelTime`      | *Cancel a trade after this much seconds if it still requires confirmation*                           | `3600`     |
+| `tradeCancelTime`             | *Cancel a trade after this much milliseconds*                                                                                    | `86400000`     |
+| `tradePendingCancelTime`      | *Cancel a trade after this much milliseconds if it still requires confirmation*                           | `86400000`     |
 | `language`                    | *Set language of the item descriptions [Check below for list]*                                       | `en`       |
 | `tradePollInterval`           | *Check for new trades every X milliseconds*                                                          | `5000`     |
 | `tradeCancelOfferCount`       | *Cancel trades if there is X amount of trades outgoing/incoming per bot*                             | `30`       |
-| `tradeCancelOfferCountMinAge` | *Automatic cancel trade if it is minimum X seconds old.*                                             | `60`       |
+| `tradeCancelOfferCountMinAge` | *Automatic cancel trade if it is minimum X milliseconds old.*                                             | `3600000`       |
 | `cancelTradeOnOverflow`       | *Automatically cancel old trades if there is 5 trades per person or 30 trades overall (Steam limit)* | `true`     |
 ---
 Check here for language codes
