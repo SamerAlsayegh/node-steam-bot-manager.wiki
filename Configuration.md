@@ -19,5 +19,13 @@ A description of the config is found below:
 | `tradeCancelOfferCount`       | *Cancel trades if there is X amount of trades outgoing/incoming per bot*                             | `30`       |
 | `tradeCancelOfferCountMinAge` | *Automatic cancel trade if it is minimum X milliseconds old.*                                             | `3600000`       |
 | `cancelTradeOnOverflow`       | *Automatically cancel old trades if there is 5 trades per person or 30 trades overall (Steam limit)* | `true`     |
+| `ssl`       | *Omit this config option, if you are not running an SSL API server (for secure requests)* | `check below`     |
+---
+
+
+| SSL                  |  Description                                                                                         |  Default   |
+|:----------------------------:|:-----------------------------------------------------------------------------------------------------|:----------:|
+| `key`                  | *Path to the key file, make sure the key has extension '.key'*                                                            | `nameOfKeyFileWithoutExtension`     |
+| `cert`                  | *Path to the cert file, make sure the cert has extension '.cert'*                                                            | `nameOfCertFileWithoutExtension`     |
 ---
 Check here for language codes
